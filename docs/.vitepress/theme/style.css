@@ -1,0 +1,62 @@
+:root {
+  --vp-c-brand-1: #795548;
+  --vp-c-brand-2: #69483b;
+  --vp-c-brand-3: #795548;
+
+  --vp-c-bg: #faf7f2;
+  --vp-c-bg-soft: #e8dcd0;
+  --vp-c-bg-alt: #f3ebe3;
+
+  --vp-c-text-1: #292421;
+  --vp-c-text-2: #69584e;
+
+  --vp-button-brand-bg: #795548;
+  --vp-button-brand-hover-bg: #5e4035;
+  --vp-button-brand-text: #ffffff;
+
+  --vp-home-hero-name-color: #795548;
+
+  --vp-font-family-base: "Helvetica Neue", Arial, sans-serif;
+}
+
+.dark {
+  --vp-c-bg: #292421;
+  --vp-c-bg-soft: #382f2a;
+  --vp-c-bg-alt: #312925;
+  --vp-c-text-1: #faf7f2;
+  --vp-c-text-2: #d8c9bc;
+  --vp-c-brand-1: #d5b99f;
+  --vp-home-hero-name-color: #d5b99f;
+}
+
+.VPHero .name {
+  font-family: Georgia, serif;
+  font-weight: 500;
+}
+
+.VPHero .text {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+.VPFeature {
+  border-radius: 20px !important;
+  transition: transform 0.3s ease;
+}
+
+.VPFeature:hover {
+  transform: translateY(-5px);
+}
+
+.VPButton {
+  border-radius: 30px !important;
+}
+
+.vp-doc img {
+  border-radius: 15px;
+  margin: 20px 0;
+}
+
+.VPFooter {
+  border-top: 1px solid #c5a88d;
+}
